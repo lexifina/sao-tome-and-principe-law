@@ -1,6 +1,6 @@
-# Constituicao de 1990 lei 7 90
+# Constituição Política da República de São Tomé e Príncipe de 5 de Novembro de 1975
 
-- Source: pt.scribd.com (copie) (copy: Web search (pt.scribd.com)), <https://pt.scribd.com/document/473256821/Constituicao-de-1990-lei-7-90-pdf>
-- Date: 1975-07-12 (Date extracted from text: 12 de julho de 1975)
-- Text layer: html
-- Units: full text (no article headings found)
+- Source: CEDIS - NOVA School of Law (copy) (copy: CEDIS - NOVA School of Law (cedis.novalaw.unl.pt)), <https://cedis.novalaw.unl.pt/wp-content/uploads/2021/01/CONST-STOME-75.pdf>
+- Date: 1975-11-05 (Data constante do título oficial: Constituição Política da República de São Tomé e Príncipe de 5 de Novembro de 1975.)
+- Text layer: born-digital
+- Units: 49
