@@ -1,168 +1,305 @@
 # Preâmbulo
 
-..."
-.• I :1
-Quinta-feira, 30 de Dezembro de 2004 Número 1.3
-AMP· STP
-ENTRADAW
-oata:W tL~k-c 1-
-Dep:M:l:~
-~ "C{'Class:~ ,"..~>1
-Ass· ~-
-I
-SÃO TOMÉ E PRÍNCIPE
-SUPLEMENTO
-SUMÁRIO
-ANÚNCIOSJUDICIAISEOUTROS
-ASSEMBtElANACIONAL
-- Lei n," 8/2004.
-Direcção dos registos e Notariado
-- Constituição de Sociedade.
+Quinta-feira,  30 de Dezembro de 2004                       Número 13 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DIÁRIO DA REPÚBLICA 
+S U M Á R I O 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ASSEMBLEIA NACIONAL 
+- Lei n.º 8/2004. 
+ 
+ANÚNCIOS JUDICIAIS E OUTROS 
+ 
+Direcção dos registos e Notariado 
+- Constituição de Sociedade. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+SÃO TOMÉ E PRÍNCIPE 
+SUPLEMENTO  
 
+ 
+308   SÃO TOMÉ E PRÍNCIPE - DIÁRIO DA REPÚBLICA    N.º 13 – 30 de Dezembro 2004 
+ASSEMBLEIA NACIONAL 
+ 
+Lei n.º 8 /2004 
+ 
+Lei-Quadro Das Receitas Petrolíferas 
+ 
+Preâmbulo 
+ 
+A República Democrática de São Tomé e Príncip e 
+deverá, brevemente, começar a receber receitas finance i-
+ras resultantes da exploração dos seus recursos petrolíf e-
+ros. Associadas a esta realidade estão questões estratég i-
+cas complexas, que impo rta antecipar, resolver e regular, 
+para que tais receitas poss am potenciar o pr ogresso e o 
+desenvolvimento económico e social sustent ado de São 
+Tomé e Príncipe.  
+ 
+Com base nestes princípios, é adoptada a pr esente lei, 
+guiada por duas ideias fundamentais. A prime ira centra-
+se no pagamento e gestão das receitas petrolíferas. Procu-
+rou-se dar resposta às principais pre ocupações que a 
+experiência internacional tem revelado, tomando em 
+linha de conta a realidade nacional e a necessidade de ser 
+o povo São -tomense a tomar as decisões estratégicas 
+relativamente ao seu futuro.  
+ 
+Para o efeito, cria-se uma conta – a Conta Nacional do 
+Petróleo – onde deverão ser directamente depos itadas 
+todas as receitas petrolíferas e introduzem -se mecani s-
+mos destinados a assegurar que as receitas não irão ser 
+utilizadas indiscriminadamente. Para  isso, são previ stas 
+limitações à sua ut ilização, mas sem com isso excluir a 
+necessidade de tomar decisões acerca dos sectores prior i-
+tários onde irão ser concentradas as despesas e a respe c-
+tiva repartição de valores.  
+ 
+De igual modo, prevêem -se mec anismos para evitar 
+que as receitas sejam canalizadas para outras co ntas. 
+Com efeito, as receitas apenas poderão ser deposit adas 
+nas Contas do Tesouro do Estado ou em contas abe rtas 
+para o efeito, com a autoriz ação da Assembleia Nacional 
+em nome do Estado. 
+ 
+Introduzem-se limites quantitativos e qualitat ivos às 
+receitas petrolíferas que p oderão ser canalizadas para 
+despesas orçamentais anuais. Os primeiros definem com 
+alguma amplitude os montantes máximos das desp esas 
+anuais financiadas pelas receitas petrolíferas. Os segu n-
+dos fixam os pri ncípios básicos que devem presidir ao 
+cálculo daquelas despesas dentro dos limites máximos 
+fixados, a saber: (I) planeamento e previsão futura de 
+receitas; e (II) ausência de distorções na economia. 
+ 
+Foi também ponderada a natureza finita dos r ecursos 
+petrolíferos e a necessidade de introduzir mec anismos 
+que permitam a São Tomé e Príncipe enfrentar a era 
+posterior ao petróleo com um mínimo de repercu ssões 
+económicas. Para isso, criou -se uma subconta de reserva 
+– o Fundo Perm anente de  São Tomé e Príncipe – onde 
+deverão ser depositadas parte das receitas petrolíf eras e 
+cuja utilização está fortemente condicionada, salvo qua n-
+to aos rendimentos que forem gerados pelas suas aplic a-
+ções. Pretende-se que, quando os recursos petrol íferos se 
+esgotarem, o povo São -tomense possa ainda continuar a 
+beneficiar de receitas dos rendimentos ger ados pelas 
+aplicações desta subconta de reserva.  
+ 
+A gestão e investimentos das receitas petrolíf eras são 
+atribuídos a um Comité de Gestão e Investime ntos, que é 
+a instituição com competência atribuída por lei para o 
+efeito; devendo actuar de acordo com a regra do invest i-
+dor prudente, com os princípios estabelecidos na presente 
+lei e na política de gestão e investimentos.  
+ 
+Introduzem-se mecanismos que a ssegurem a gestão e 
+o investimento eficazes das receitas petrolíferas, estab e-
+lecendo distintas prioridades em função da sua afectação. 
+Todas as receitas destinadas ao fina nciamento da despesa 
+pública deverão ser geridas em função de preocupações 
+de liquidez imediata,  enquanto que as que são deposit a-
+das no fundo permanente deverão ter objectivos de rent a-
+bilidade a médio e longo prazo. Estes pri ncípios deverão 
+estar reflectidos na política de gestão e invest imentos, 
+que guiará a gestão e investimentos das receitas. 
+ 
+A s egunda ideia fundamental da lei centra -se nos 
+mecanismos de auditoria, p ublicidade e fiscalização da 
+gestão das rece itas petrolíferas, que se consideram da 
+maior importância para assegurar que a presente lei seja 
+executada de acordo com os seus objectivos. 
+ 
+Estão previstas duas auditorias anuais às contas do 
+petróleo onde serão depositadas as receitas petrolíf eras: 
+uma realizada pelo Tribunal de Contas e outra real izada 
+por uma empresa internacional de auditoria de rep utação 
+internacional.  
+ 
+Consagram-se re gras claras de transparência e publ i-
+cidade relativamente a todos os actos e documentos rel a-
+cionados com o exercício da actividade petrolífera. Por 
+um lado, introduzem -se mecanismos que limitam a co n-
+fidencialidade dos contr atos que tenham por objecto 
+recursos ou r eceitas petrolíferas, o registo e publicidade 
+obrigatória de todos os documentos e informações rela -
+cionados com o sector. Por outro, são conferidos a todas 
+as pessoas amplos direitos de acesso à informação. 
+ 
+Cria-se também uma Comissão de Fiscaliza ção do 
+Petróleo, com características de independência e aut o-
+nomia administrativa e financeira, que lhe assegurem 
+uma actuação eficaz, com poderes fiscalizadores, invest i-
+gatórios e sancionatórios. 
+ 
+Por último, a lei clarifica que as suas disposições apl i-
+cam-se à Zona de Dese nvolvimento Conjunto; estabelece 
+um leque de incompatibilidades ao exercício de ca rgos 
+nos órgãos criados pela lei; e agrava de um terço, nos 
+seus mínimos, as sanções previstas em lei geral para 
+punir condutas que violem as disposições da presente lei. 
 
-308 SÃo TOMÉE PRÍNCIPE-DlARIODAREPÚBLICA N. o 13 30 de Dezembro 2004
-ASSEMBLEIANACIONAL
-Lei n.o 8 /2004
-Lei-Quadro Das Receitas Petrolíferas
-Preâmbulo
-~ RepúblicaDemocráticade SãoTomée Príncipede-
-vera, brevemente,começara receberreceitasfinanceiras
-resultantesda exploraçãodos seus recursospetrolíferos.
-Associadasa esta realidadeestão questõesestratégicas
-complexas, que importa antecipar, resolver e regular,
-para que tais receitaspossampotenciaro progressoe o
-desenvolvimentoeconómicoe social sustentadode São
-Tomée Príncipe. .
-.Combase nestesprincípios,é adoptadaa presentelei,
-guiadapor duas ideiasfundamentais.A primeiracentra-
-senopagamentoe gestãodasreceitaspetrolíferas.Procu-
-rou-se dar resposta às principais preocupaçõesque a
-experiência internacional tem revelado.tomando em
-linhade contaa realidadenacionale a necessidadedeser
-o ~vo São-tomensea tomar as decisões estratégicas
-relativamenteao Seufuturo..
-Para o efeito,cria-seumaconta- a ContaNacionaldo
-Petróleo - onde deverão ser directamentedepositadas
-todas as receitas petrolíferase introduzem-semécanís-
-mos destinadosa assegurarque as receitasnão irão ser
-utilizadasindiscriminadamente.Para isso, são previstas
-limitaçõesà sua utilização,mas sem com issoexcluira
-necessidadede tomardecisõesacercadossectorespriori-
-táriosonde irão ser concentradasas despesase a respec-
-tivarepartiçãodevalores.
-De igual modo, prevêem-semecanismospara evitar
-que as receitas sejam canalizadas para outras contas.
-e Com efeito, as receitasapenaspoderãoser depositadas
-nas Contas do Tesourodo Estadoou em contasabertas
-para o efeito,coma autorizaçãoda AssembleiaNacional
-emnomedoEstado.
-~troduzem~selimites quantitativose qualitativosàs
-receitas petrolíferas.que poderão ser canalizadaspara
-despesasorçamentaisanuais.Os primeirosdefinemcom
-alguma arnp~tude os montantesmáximosdas despesas
-anuais financiadaspelasreceitaspetrolíferas.Os segun-
-~s fixam os princípiosbásicosque devempresidirao
-cálculo daquelas despesasdentro dos limites máximos
-fixados,a saber: (I) planeamentoe previsãofutura de
-receitas;e (II) ausênciadedistorçõesna economia.
-Foi também ponderadaa naturezafinita dos recursos
-petrolíferose a necessidadede introduzir mecanismos
-que permitam a São Tomé e Príncipe enfrentara era
-posterio~ao petró~eocom um minimode repercussões
-económicas.Para ISSO, criou-seuma subcontade reserva
-- o FundoPermanentede SãoTomée Príncipe- onde
-d~erã? .ser depositadasparte das receitaspetrolíferase
-curautilizaçãoestáfortementecondicionada.salvoquan-
-to aos rendimentosqueforemgeradospelas'suasaplica-
-ções.Pretende-seque,quandoos recursospetrolíferosse
-esgotarem,o povoSão-tomensepossaainda continuara
-beneficiar de receitas dos rendimentos gerados pelas
-aplicaçõesdestasubcontadereserva.
-. .~ gestãoe investimentosdas receitaspetrolíferassão
-au:~~ a um Comitéde Gestãoe Investimentos,queé
-a l~tuiçãoéom competênciaatribuída por lei para o
-efeito;devendoactuarde acordocom a regra do investi-
-d~rprude~e?comosprincípiosestabelecidosna presente
-leie na politicade gestãoe investimentos.
-.In~uzem-se mecanismosque assegurema gestãoe
-o lnves~e~to eficazesdas receitaspetrolíferas,estabe-
-lecendodistintasprioridadesemfunçãoda suaafectação.
-T~ as receitasdestinadasaofinanciamentoda despesa
-publicadeverãoser geridasem funçãode preocupações
-de liquidezimediata,enquantoque as que sãodeposita-
-~~ nofundo~ente deverãoter objectivosderenta-
-bilidadea médioe longoprazo.Estesprincipiosdeverão
-estar reflectidosna politica de gestão e investimentos
-queguiaráa gestãoe inVestimentosdasreceitas, '
-A segundaideia fundalnentalda lei centra-senosme-
-canismos de auditoria, publicidade e fiscalização da
-gestão das receitas petrolíferas,que se consideramda
-maiorimportânciapara assegurarque a presentelei seja
-executadade acordocomosseusobjectivos.
-Estãoprevistasduasauditoriasanuaisàs contasdope-
-tróleo onde serão depositadasas receitas petrolíferas:
-~ realizadapeloTribunalde Contase outrarealizada
-por uma empresainternacionalde auditoriadereputação
-internacional.
-.Consagram-seregrasclaras de transparênciae publi-
-cidaderelativamentea todosos actose documentosrela-
-cionadoscom o exercícioda actividadepetrolífera.Por
-um lado, introduzem-semecanismosque limitama con-
-fidencialidade dos contratos que tenham por objecto
-recursosou receitaspetrolíferas,o registoe publicidade
-~rigatória de todosos documentose informaçõesrela-
-cionadoscom o sector.Por outro,sãoconferidosa todas
-aspessoasamplosdireitosdeacessoà informação.
-Cria-setambémuma Comissãode FiscalizaçãodoPe-
-tróleo,comcaracterísticasdeindependênciae autonomia
-administrativa e financeira, que lhe assegurem uma
-actuaçãoeficaz,compoderesfiscalizadores,investigató-
-riose sancionatórios.
-Por último,a lei clarificaqueas suasdisposiçõesapli-
-cam-seà Zonade DesenvolvimentoConjunto;estabelece
-um leque de.incompatibilidades.ao exercíciode cargos
-nos órgãos criados pela lei; e agrava de umterço, nos
-seus mínimos, as sanções previstas em lei geral para
-punircondutasqueviolemas disposiçõesdapresentelei.
-
-
-64 __________ • -_ •• _,- •• -------_.----._'._---_.- -- __ o , ••• __ • • __ •• _ •• __ • ._ •• _. • __ . • _
-DIÁRIO DA REPúBLIOA
-viabilização desta actividade, a comparticipaçã.o de
-empresas estrangeiras com experiência internacional;
-N estes ter mos, no uso das faculdades conferidas
-pela alínea d) do artigo 99.0 da Constituíção, o Go-
-verno da República Democrá.tica de S. Tomé e Prín-
-cipe, decreta e eu promulgo o seguinte:
-Artigo I.!! - É criada a Sociedade Nacional de Pe-
-tróleos de S. Tomé e Príncipe, Sociedade Anónima,
-abreviadamente designada de "STPETRO, S. A.".
-Art 2.0- São aprovados os Estatutos daSTPETRO,
-S. A., que fazem parte integrante deste diploma.
-Art.o 3.0_ ° presente decreto-lei entra em vigor
-nos termos legais.
-" '-- sto e aprovado em Conselho de Ministros, em
-S. Tomé, 80S 16 de Junho de 1998.-0 Primeiro Ministro
-e Chefe do Governo, Raúl Bragança Neto. - °Ministro
-da Justiça, Trabalho e Ad ministração Pública, Amaro
-Pereira do Oouio. - Pelo Ministro dos Negócios Estran-
-geiros e Comunidades, João Quaresma Vie!lasBexigas.
-- °Ministro da Defesa e Ordem Interna, João QuCJ-
-. ruma Viegas. Bexiços.- Pelo Ministro do Plano e
-Finanç8.$, Amaro 'Pereira do' Oouio . ~ Pelo Ministro da
-Educação, Cultura e Desporto, Cosme Bonfim Afonso
-Rifa. - °Ministro do Equipamento Social e Ambi.
-ente, Arlindo Afonso de Oorcalh», --' Pelo Ministro da
-Agricultura' ~ Pescas, Amaro Pereira do Oouto. - Pelo
-Ministro da Saúde, Ooeme Bonfim Afoneo Rita. - O
-Ministro do Comércio, Indústria e Turismo, Oosme
-Bonfim AfoneoBt·la.
-Promulgado em 9 de Julho de 1998.
-Publique-se.
-o Presidente da Repúblio&, MIGtTlIL ÃlI'J'o. D'" CUlOU
-LrSBO'" TROVO ••.D••.•
-E3TATUTOS DA SOCIEDAD~ NACIONAL
-n:;: lTrRÓLr!OS D~ S. TOMÉ ~ PRfNCIP~,
-SOCmDADr:! ANÓNIMA, "STP~l'RO, S. A."
-CAPíTULO I
-CRIAÇÃO, SEDE E ACTIVIDADE COMERCIAL
+ 
+N.º 13 – 30 de Dezembro de 2004     SÃO TOMÉ E PRÍNCIPE - DIÁRIO DA REPÚBLICA                 309 
+ 
+Nestes termos, a Assembleia Nacional decreta nos 
+termos da alínea b) do Art igo 97.º da Constituição, o 
+seguinte:  
+ 
+Capítulo I 
+Definições e Âmbito de Aplicação
