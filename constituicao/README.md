@@ -1,6 +1,6 @@
 # Lei 1 03 DR 2 Constituicao
 
-- Source: ictpolicyafrica.org (copie) (copy: Web search (ictpolicyafrica.org)), <https://ictpolicyafrica.org/fr/entity/ktutf7u9rrm?raw=true>
+- Source: faolex.fao.org (copie) (copy: Internet Archive capture 20260106000253 of https://faolex.fao.org/docs/pdf/sao117335POR.pdf), <https://faolex.fao.org/docs/pdf/sao117335POR.pdf>
 - Date: 1975-07-12 (Date extracted from text: 12 de Julho de 1975)
-- Text layer: html
-- Units: full text (no article headings found)
+- Text layer: born-digital
+- Units: 159
