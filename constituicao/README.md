@@ -1,6 +1,6 @@
-# Constituicao de 1990 lei 7 90
+# Lei 1 03 DR 2 Constituicao
 
-- Source: cedis.novalaw.unl.pt (copie) (copy: Web search (cedis.novalaw.unl.pt)), <https://cedis.novalaw.unl.pt/wp-content/uploads/2021/01/CONST-1990-1.pdf>
+- Source: ictpolicyafrica.org (copie) (copy: Web search (ictpolicyafrica.org)), <https://ictpolicyafrica.org/fr/entity/ktutf7u9rrm?raw=true>
 - Date: 1975-07-12 (Date extracted from text: 12 de Julho de 1975)
-- Text layer: born-digital
-- Units: 159
+- Text layer: html
+- Units: full text (no article headings found)
