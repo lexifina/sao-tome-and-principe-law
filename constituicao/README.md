@@ -1,6 +1,6 @@
-# Constituição Política da República Democrática de São Tomé e Príncipe (Lei n.º 7/90)
+# Lei n.º 1/2003 — Revisão Constitucional (Constituição da República Democrática de São Tomé e Príncipe)
 
-- Source: Tribunal Constitucional de São Tomé e Príncipe (copy) (copy: Internet Archive capture 20210731183738 of http://www.tribunalconstitucional.st/wp-content/uploads/2021/07/Constituicao-de-1990-lei-7-90.pdf), <https://web.archive.org/web/20210731183738id_/http://www.tribunalconstitucional.st/wp-content/uploads/2021/07/Constituicao-de-1990-lei-7-90.pdf>
-- Date: 1990-09-20 (Lei n.º 7/90 (Revisão Constitucional de 1990), publicada no Diário da República de 20 de Setembro de 1990.)
-- Text layer: born-digital
-- Units: 127
+- Source: ICT Policy Africa (copy) (copy: ICT Policy Africa (ictpolicyafrica.org)), <https://ictpolicyafrica.org/fr/entity/ktutf7u9rrm?raw=true>
+- Date: 2003-01-29 (Published in Diário da República n.º 2, 29 de Janeiro de 2003 (Lei n.º 1/2003).)
+- Text layer: html
+- Units: full text (no article headings found)
