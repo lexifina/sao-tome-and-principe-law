@@ -1,6 +1,6 @@
-# Lei 1 03 DR 2 Constituicao
+# Constituição Política da República de São Tomé e Príncipe de 5 de Novembro de 1975
 
-- Source: faolex.fao.org (copie) (copy: Internet Archive capture 20260106000253 of https://faolex.fao.org/docs/pdf/sao117335POR.pdf), <https://faolex.fao.org/docs/pdf/sao117335POR.pdf>
-- Date: 1975-07-12 (Date extracted from text: 12 de Julho de 1975)
+- Source: CEDIS - NOVA School of Law (copy) (copy: CEDIS - NOVA School of Law (cedis.novalaw.unl.pt)), <https://cedis.novalaw.unl.pt/wp-content/uploads/2021/01/CONST-STOME-75.pdf>
+- Date: 1975-11-05 (Data constante do título oficial: Constituição Política da República de São Tomé e Príncipe de 5 de Novembro de 1975.)
 - Text layer: born-digital
-- Units: 159
+- Units: 49
