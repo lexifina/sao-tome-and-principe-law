@@ -1,0 +1,6 @@
+# Council Decision 2006/83/EC on the signing on behalf of the European Community and provisional application of the Agreement in the form of an Exchange of Letters extending the Protocol setting out, for the period from 1 June 2005 to 31 May 2006, the fishing opportunities and financial contribution provided for in the Agreement between the European Economic Community and the Government of the Democratic Republic of Sao Tome and Principe on fishing off the coast of Sao Tome and Principe.
+
+- Source: FAO (FAOLEX) via ECOLEX (copie) (copy: ECOLEX / FAOLEX (https://www.ecolex.org/details/legislation/council-decision-200683ec-on-the-signing-on-behalf-of-the-european-community-and-provisional-application-of-the-agreement-in-the-form-of-an-exchange-of-letters-extending-the-protocol-setting-out-for-the-period-from-1-june-2005-to-31-may-2006-the-fishing-opportunities-and-financial-contribution-provided-for-in-the-agreement-between-the-european-economic-community-and-the-government-of-the-democratic-republic-of-sao-tome-and-principe-on-fishing-off-the-coast-of-sao-tome-and-principe-lex-faoc061929/?type=legislation&q=Sao+Tome+and+Principe&page=1)), <https://faolex.fao.org/docs/pdf/bi-61929E.pdf>
+- Date: 2006-01-30 (Date extracted from first 2000 chars of PDF text (2006-01-30))
+- Text layer: born-digital
+- Units: full text (no article headings found)
