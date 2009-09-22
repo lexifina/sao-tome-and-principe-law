@@ -1,6 +1,6 @@
-# Presidential Decree No. 9/2008 ratifying the Kyoto Protocol to the United Nations Framework Convention on Climate Change.
+# Microsoft Word - DR n.º 62
 
-- Source: FAO (FAOLEX) via ECOLEX (copie) (copy: ECOLEX / FAOLEX (https://www.ecolex.org/details/legislation/presidential-decree-no-92008-ratifying-the-kyoto-protocol-to-the-united-nations-framework-convention-on-climate-change-lex-faoc196586/?type=legislation&q=Sao+Tome+and+Principe&page=3)), <https://faolex.fao.org/docs/pdf/sao196586.pdf>
-- Date: 2008-05-19 (Date extracted from first 2000 chars of PDF text (2008-05-19))
+- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of https://faolex.fao.org/docs/pdf/sao215297.pdf)), <https://faolex.fao.org/docs/pdf/sao215297.pdf>
+- Date: 2009-09-22 (Diário da República publication date in header (2009-09-22).)
 - Text layer: born-digital
-- Units: 26
+- Units: full text (no article headings found)
