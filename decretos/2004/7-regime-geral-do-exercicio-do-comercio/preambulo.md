@@ -1,5 +1,7 @@
 # Preâmbulo
 
+# Preâmbulo
+
 A regulamentação do exercício da actividade comercial em S. Tomé e Príncipe aparenta-se ainda muito deficiente e incompleta;
 
 Em consequência disso, assiste-se à uma proliferação e disseminação de estabelecimentos comerciais sem o devido licenciamento legal e sem as mínimas condições de operacionalidade;
