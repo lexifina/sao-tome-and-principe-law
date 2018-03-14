@@ -1,9 +1,17 @@
 # Preâmbulo
 
-República Democrática de (277 Temée Principe
+/
+y À po _ ( 2 + .
+República Democrática de Mao Dame e Principe
 Presidente
-Decreto Presidencial nº. ty /2018
-Considerando o disposto no artigo 82º, alínea b) e no artigo 84º.,
-da Constituição da República, decreto:
-Ú
-:
+Decreto Presidencial n*._2 /2018
+
+Tornando-se necessário proceder á nomeagáo do Embaixador
+Extraordinário e Plenipotenciário da República Democrática de
+Sáo Tomé e Príncipe na República Popular da China;
+
+Q Nestes termos, no uso das competéncias que me sáo conferidas pela
+alínea d), do artigo 82º e pelo artigo 84º, ambos da Constituição da
+República, decreto o seguinte:
+
+|
