@@ -1,7 +1,9 @@
 # Assinaturas
 
-Publique-se.
-Feito em São Tomé, 14 de Março de 2018.
-. À E
-varisto do Espirito Santo Ca alho. 7
-Presidente da República
+Publique-se.-
+Assembleia Nacional, em São Tomé, aos 09 de Março de 2018.
+|
+O Presidente da Assembleia Nacional,
+| Pre da Graca Yoo
+| José da Graça Diogo!
+|
