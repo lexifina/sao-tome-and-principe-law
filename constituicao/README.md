@@ -1,6 +1,6 @@
-# decreto-presidencial-n-6
+# decreto-presidencial-n-7
 
-- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of http://www.presidencia.st/index.php/pt/magistratura/documentos?download=5:decreto-presidencial-n-6)), <http://www.presidencia.st/index.php/pt/magistratura/documentos?download=5:decreto-presidencial-n-6>
-- Date: 2018-03-18 (Diário da República publication date in header (2018-03-18).)
+- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of http://www.presidencia.st/index.php/pt/magistratura/documentos?download=6:decreto-presidencial-n-7)), <http://www.presidencia.st/index.php/pt/magistratura/documentos?download=6:decreto-presidencial-n-7>
+- Date: 2018-04-06 (Diário da República publication date in header (2018-04-06).)
 - Text layer: born-digital
 - Units: 3
