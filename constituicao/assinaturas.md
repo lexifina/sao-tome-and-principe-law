@@ -1,7 +1,7 @@
 # Assinaturas
 
-Publique-se.
-E Feito em São Tomé, 10 de Julho de 2018
-AN > A
-Evaristo do Espirito/Santo Carvalho E
-Presidente da República
+PUBLIQUE-SE.
+Feito em São Tomé, 6 de Agosto de 2018.
+re Le pe larval, .
+EVARISTO DO ESPÍRIT SANTO CARVALHO
+PRESIDENTE DA REPUBLICA
