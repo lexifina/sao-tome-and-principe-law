@@ -1,12 +1,12 @@
 # Preâmbulo
 
-República Democrática vas de São Tomé e Principe
+República Democrática tag de São Tomé e Príncipe
 Presidência da República
-Decreto Presidencial nº. 46 /2018
+Decreto Presidencial nº. 45/2018
+
 Tornando-se necessário proceder à nomeação do Embaixador
 Extraordinário e Plenipotenciário da República Democrática de
-São Tomé e Príncipe na República da Moçambique;
-4 y Nestes termos, no uso das competéncias que me sáo conferidas pela
+São Tomé e Príncipe na República dos Camarões;
+Nestes termos, no uso das competências que me são conferidas pela
 alínea d), do artigo 82º e pelo artigo 84º, ambos da Constituição da
 República, decreto o seguinte:
-|
