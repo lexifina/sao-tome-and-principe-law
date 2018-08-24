@@ -1,7 +1,9 @@
 # Assinaturas
 
-Publique-se. :
-Feito em Säo Tomé, 24 de Agosto de 2018.
-1.3 já
-Evaristo do Espílito Santo Carvalho <=
-Presidente da República E
+Publique-se.
+Feito em São Tomé, 24 de Agosto de 2018
+
+AA
+
+Evaristo do Espítito Santo Carvalho ee
+Presidente da República
