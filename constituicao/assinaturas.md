@@ -1,29 +1,28 @@
 # Assinaturas
 
-Feito em Sáo Tomé, 18 de Setembro de 2018. :
-— E le ?
-Evaristo de Espírito Santo Carvalho. >=
+Publique-se.
+Feito em São Tomé, 18 de Setembro de 2018.
+Evaristo de Espírito Santo Carvalho ss
 Presidente da República
 
-República Democrática VEN de São Tomé e Príncipe
+República Democrática Vas de São Tomé e Principe
 Presidência da República
-Instrumento de Ratificagáo
+
+Instrumento de Ratificação
 Faz- se saber, aos que este Instrumento de Ratificação virem, que
-foi ratificado, por Decreto Presidencial nº. 22/2018, de 18 de
-Setembro, o Protocolo ao Tratado de Criação da Comunidade
-Económica Africana relativo ao Parlamento Pan-Africano, cujo
-ha texto em língua portuguesa faz parte integrante do referido Decreto
-Presidencial.
-Como consequência, as disposições do Protocolo ao Tratado de
-Criação da Comunidade Económica Africana relativo ao
-Parlamento Pan-Africano vigoram no direito Santomense e
-deverão ser cumpridas.
+foi ratificado, por Decreto Presidencial nº. 21/2018, de 18 de
+Setembro, o Protocolo Facultativo à Convenção sobre os Direitos
+das Pessoas com Deficiência, cujo texto em língua portuguesa faz
+
+Sr parte integrante do referido Decreto Presidencial.
+Como consequência, as disposições do Protocolo Facultativo à
+Convenção sobre os Direitos das Pessoas com Deficiência
+vigoram no direito Santomense e deverão ser cumpridas.
 Para fazer fé, é emitido este Instrumento de Ratificação, que vai
 por mim assinado e selado com o selo da República Democrática
 de São Tomé e Príncipe.
 Feito em São Tomé, 18 de Setembro de 2018.
-ts f dl 7
-. Â AA ER A
-eo «Ti DR
-Evaristo do Espírito Santo Carvalho ;
+Q
+E Ee ES .
+Evaristo de Espírito Santo Carval
 Presidente da República
