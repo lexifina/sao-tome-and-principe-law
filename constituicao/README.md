@@ -1,6 +1,6 @@
-# decreto-presidencial-n-17
+# decreto-presidencial-n-22
 
-- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of http://www.presidencia.st/index.php/pt/magistratura/documentos?download=16:decreto-presidencial-n-17)), <http://www.presidencia.st/index.php/pt/magistratura/documentos?download=16:decreto-presidencial-n-17>
-- Date: 2018-08-24 (Diário da República publication date in header (2018-08-24).)
+- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of http://www.presidencia.st/index.php/pt/magistratura/documentos?download=21:decreto-presidencial-n-22&start=20)), <http://www.presidencia.st/index.php/pt/magistratura/documentos?download=21:decreto-presidencial-n-22&start=20>
+- Date: 2018-08-31 (Diário da República publication date in header (2018-08-31).)
 - Text layer: born-digital
-- Units: 3
+- Units: 2
