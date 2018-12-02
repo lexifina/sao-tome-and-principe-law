@@ -1,12 +1,13 @@
 # Preâmbulo
 
-República Democrática val de São Tomé e Principe
+República Democrática PT de Sáo Tomé e Príncipe
 Presidência da República
-Decreto Presidencial nº. 25 /2018
-Ouvido os Partidos Políticos com assento parlamentar na Assembleia
-Nacional, resultante das eleições legislativas realizadas em 7 de
-Outubro do corrente ano e;
-Perante a atual correlação de forças políticas nessa mesma
-Assembleia e tendo em conta os superiores interesses da Nação;
-Nestes termos, no uso das competências que me são conferidas pelo
-artigo 84º da Constituição, decreto:
+Decreto Presidencial nº.26/2018
+Tendo o Primeiro Ministro e Chefe do Governo, nomeado por Decreto
+Presidencial nº. 25/2018, de 29 de Novembro, submetido ao Presidente
+da República a proposta das personalidades para o XVII Governo
+E Constitucional;
+Atento ao disposto na alínea h) do artigo 81º, conjugado com o nº. 2 do
+artigo do 110º, ambos da Constituição da República;
+Assim, por força do artigo 84º da Constituição, o Presidente da
+República decreta o seguinte:
