@@ -1,7 +1,9 @@
 # Assinaturas
 
 Publique-se.
-Feito em São Tomé, 29 de Novembro de 2018.
-! {
-Evaristo do Espírito Sarto Carvalho —————
-Presidente da República 3
+Feito em São Tomé, 02 de Dezembro de 2018.
+t
+ARA
+Sl
+- O Presidente da Répüblica A
+Evaristo ão Espírito Santo Carvalho
