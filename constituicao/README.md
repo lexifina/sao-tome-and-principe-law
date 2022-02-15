@@ -1,6 +1,6 @@
-# decreto-presidencial-n-26
+# Law No. 4/2022 against Noise Pollution.
 
-- Source: Hugging Face (copie) (copy: Hugging Face dataset endomorphosis/ipfs_saotome_laws (copy of http://www.presidencia.st/index.php/pt/magistratura/documentos?download=25:decreto-presidencial-n-26&start=20)), <http://www.presidencia.st/index.php/pt/magistratura/documentos?download=25:decreto-presidencial-n-26&start=20>
-- Date: 2018-12-02 (Diário da República publication date in header (2018-12-02).)
+- Source: FAO (FAOLEX) via ECOLEX (copie) (copy: ECOLEX / FAOLEX (https://www.ecolex.org/details/legislation/law-no-42022-against-noise-pollution-lex-faoc210796/?type=legislation&q=Sao+Tome+and+Principe&page=7)), <https://faolex.fao.org/docs/pdf/sao210796.pdf>
+- Date: 2022-02-15 (Date extracted from first 2000 chars of PDF text (2022-02-15))
 - Text layer: born-digital
-- Units: 2
+- Units: 26
