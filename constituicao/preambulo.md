@@ -1,13 +1,37 @@
 # Preâmbulo
 
-República Democrática PT de Sáo Tomé e Príncipe
-Presidência da República
-Decreto Presidencial nº.26/2018
-Tendo o Primeiro Ministro e Chefe do Governo, nomeado por Decreto
-Presidencial nº. 25/2018, de 29 de Novembro, submetido ao Presidente
-da República a proposta das personalidades para o XVII Governo
-E Constitucional;
-Atento ao disposto na alínea h) do artigo 81º, conjugado com o nº. 2 do
-artigo do 110º, ambos da Constituição da República;
-Assim, por força do artigo 84º da Constituição, o Presidente da
-República decreta o seguinte:
+329  I SÉRIE SÃO TOMÉ E PRÍNCIPE - DIÁRIO DA REPÚBLICA   N.º 16 – 15  de Fevereiro de 2022 
+ASSEMBLEIA NACIONAL 
+ 
+Lei n.º 4/2022 
+ 
+Lei contra a Poluição Sonora 
+ 
+Preâmbulo 
+ 
+A prevenção do ruído e o controlo da poluição sono- 
+ra visando a salvaguarda da Saúde Pública e o bem-
+estar das populações constitui tarefa fundamental do 
+Estado. Nos últimos anos, devido à dinâmica da socie- 
+dade são-tomense e do próprio aumento de actividades 
+económicas, tem feito emergir novas fontes de ruído 
+que põem em causa o direito ao descanso, à paz e à 
+tranquilidade dos cidadãos.  
+ 
+Neste contexto, surge a necessidade de se legislar no 
+sentido de promover a Saúde Pública, que tem por 
+objectivo o bem-estar físico e mental das populações e 
+a sua equilibrada inserção no meio sócio-ecológico em 
+que vivem.  
+ 
+O presente regime geral sobre a poluição sonora e o 
+ruído visa seguir o espírito das normas constantes na 
+nossa Constituição quanto à importância da Saúde 
+Pública e do bem-estar das populações. 
+ 
+Assim sendo, a Assembleia Nacional decreta, nos 
+termos da alínea b) do artigo 97.º da Constituição, o 
+seguinte: 
+ 
+CAPÍTULO I 
+Disposições Gerais
