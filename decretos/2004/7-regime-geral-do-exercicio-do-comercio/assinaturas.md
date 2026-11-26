@@ -1,4 +1,4 @@
-# Assinaturas
+# Aprovação, promulgação e assinaturas
 
 Visto e aprovado em Concelho de Ministros de 18 de Setembro de 2003.-A Primeira Ministra e Chefe do Governo, Maria das Neves Ceita Batista de Sousa.
 
